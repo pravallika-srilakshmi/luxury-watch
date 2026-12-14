@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FOSSIL Signature — Timeless Elegance. Unmatched Presence.</title>
+  <meta name="description"
+    content="Experience the luxury gold Fossil Signature chronograph — a motion-flow showcase of precision horology, timeless elegance, and unmatched presence." />
+
+  <!-- Luxury Google Fonts with graceful fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Atmospheric gold dust canvas across the entire experience -->
+  <canvas id="gold-dust-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle scroll progress filament -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-fill" id="scrollProgressFill"></div>
+  </div>
+
+  <!-- Minimal floating luxury navigation -->
+  <header class="site-header" id="siteHeader">
+    <a href="#intro" class="brand-mark" aria-label="Fossil Signature Home">
+      <span class="brand-crown" aria-hidden="true">◆</span>
+      <span class="brand-name">FOSSIL</span>
+      <span class="brand-sub">SIGNATURE</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="#intro" class="nav-link active" data-section="intro">Presence</a>
+      <a href="#work" class="nav-link" data-section="work">Horology</a>
+      <a href="#remain" class="nav-link" data-section="remain">Signature</a>
+      <a href="#slides" class="nav-link" data-section="slides">Collection</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1 (INTRO): LEFT TEXT + RIGHT ANIMATED WATCH
+         Video: watch-rotates-dismantle.mp4
+    ========================================================== -->
+    <section id="intro" class="hero-section" aria-label="Timeless Elegance Introduction">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+
+      <div class="section-split hero-split">
+        <div class="hero-content-col">
+          <p class="eyebrow-label">Fossil Signature · Gold Chronograph Edition</p>
+          <h1 class="hero-headline">
+            <span class="gold-shimmer-text">TIMELESS ELEGANCE.</span>
+            <span class="hero-headline-line">UNMATCHED PRESENCE.</span>
+          </h1>
+
+          <blockquote class="hero-quote">
+            “A watch is more than an instrument of time. It is a reflection of your personality, confidence, and style.”
+          </blockquote>
+
+          <p class="hero-description">
+            Sculpted in radiant brushed gold with an obsidian chronograph dial, the Fossil Signature unites mechanical
+            artistry with effortless authority.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="luxury-btn" id="discoverBtn">
+              <span class="luxury-btn-text">Discover the Watch</span>
+              <span class="luxury-btn-arrow" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media-col">
+          <div class="hero-video-stage" id="heroVideoStage">
+            <video id="introVideo" class="hero-video" src="assets/watch-rotates-dismantle.mp4" autoplay muted loop
+              playsinline preload="auto"
+              aria-label="Animated luxury gold Fossil watch rotating and dismantling"></video>
+            <div class="hero-vignette" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue-line"></span>
+        <span class="scroll-cue-label">Scroll to Explore</span>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2 (WORK): CONTINUOUS HOROLOGY — LEFT 4-PART FLOW + RIGHT NATURAL WATCH
+         Video: clock-needle-rotate.mp4
+    ========================================================== -->
+    <section id="work" class="motion-section" aria-label="Luxury Watch Animation and Quotations">
+      <div class="motion-sticky-viewport">
+        <div class="motion-ambient-halo" id="workHalo" aria-hidden="true"></div>
+
+        <div class="section-split work-split">
+          <div class="work-content-col">
+            <span class="eyebrow-label">Horological Mastery · Continuous Motion</span>
+
+            <div class="work-quote-stack" id="workQuoteStack">
+              <div class="motion-beat is-active" id="motionBeat1">
+                <span class="beat-kicker">01 · Precision &amp; Elegance</span>
+                <blockquote class="motion-quote">
+                  “More than a timepiece. A symbol of elegance, a statement of confidence, and a reflection of timeless
+                  luxury.”
+                </blockquote>
+                <p class="work-subcopy">
+                  Every calibrated sweep of the gold chronograph hands captures disciplined engineering and quiet
+                  authority.
+                </p>
+              </div>
+
+              <div class="motion-beat" id="motionBeat2">
+                <span class="beat-kicker">02 · Character &amp; Prestige</span>
+                <blockquote class="motion-quote">
+                  “True luxury is not simply what you wear; it is the value, character, and confidence it represents.”
+                </blockquote>
+                <p class="work-subcopy">
+                  Built to elevate every gesture with poised balance, enduring finish, and unmistakable presence.
+                </p>
+              </div>
+
+              <div class="motion-beat" id="motionBeat3">
+                <span class="beat-kicker">03 · Horological Craftsmanship</span>
+                <blockquote class="motion-quote">
+                  “Crafted for those who measure life not in fleeting minutes, but in defining milestones.”
+                </blockquote>
+                <p class="work-subcopy">
+                  Three luminous chronograph sub-dials, a sculpted tachymeter bezel, and warm brushed gold unite in
+                  seamless harmony.
+                </p>
+              </div>
+
+              <div class="motion-beat" id="motionBeat4">
+                <span class="beat-kicker">04 · Timeless Authority</span>
+                <blockquote class="motion-quote">
+                  “Every second in motion is a quiet reminder of purpose, achievement, and enduring pride.”
+                </blockquote>
+                <p class="work-subcopy">
+                  Unbroken mechanical rhythm designed to command every room and endure across generations.
+                </p>
+              </div>
+            </div>
+
+            <div class="work-phase-bar" aria-hidden="true">
+              <span class="phase-pill active" id="phaseDot1">01 · Elegance</span>
+              <span class="phase-pill" id="phaseDot2">02 · Prestige</span>
+              <span class="phase-pill" id="phaseDot3">03 · Craft</span>
+              <span class="phase-pill" id="phaseDot4">04 · Authority</span>
+            </div>
+          </div>
+
+          <div class="work-media-col">
+            <div class="motion-video-layer" id="workVideoLayer">
+              <video id="workVideo" class="motion-video" src="assets/clock-needle-rotate.mp4" autoplay muted loop
+                playsinline preload="auto" aria-label="Animated watch dial with rotating clock needles"></video>
+              <div class="motion-vignette" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3 (REMAIN): WATCH IMAGE LEFT + QUOTATIONS & INTRO RIGHT
+         Image: fossil-watch.jpg
+    ========================================================== -->
+    <section id="remain" class="showcase-section" aria-label="Fossil Gold Watch Showcase">
+      <div class="section-split showcase-split">
+        <div class="showcase-media-col reveal-on-scroll" id="showcaseImageStage">
+          <div class="showcase-golden-aura" aria-hidden="true"></div>
+          <figure class="showcase-figure">
+            <img src="assets/fossil-watch.jpg"
+              alt="Gold Fossil Signature chronograph watch with black dial and gold-tone bracelet"
+              class="showcase-image" id="showcaseImage" />
+            <div class="showcase-image-fade" aria-hidden="true"></div>
+          </figure>
+        </div>
+
+        <div class="showcase-content-col reveal-on-scroll">
+          <span class="eyebrow-label">The Fossil Signature Chronograph</span>
+
+          <blockquote class="featured-quote">
+            “Time is precious. Wear something that reflects its value.”
+          </blockquote>
+
+          <div class="gold-hairline" aria-hidden="true"></div>
+
+          <p class="showcase-lead-copy">
+            Bathed in a luminous gold-tone finish and anchored by a deep obsidian black dial, this chronograph unites
+            three precision sub-dials, a day-month calendar aperture, and a seamlessly articulated bracelet into one
+            unforgettable statement.
+          </p>
+
+          <blockquote class="secondary-quote">
+            “Elegance is not about being noticed; it is about being remembered.”
+          </blockquote>
+
+          <div class="showcase-specs-strip">
+            <div class="spec-item">
+              <span class="spec-label">Edition Price</span>
+              <span class="spec-value">$295</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Finish</span>
+              <span class="spec-value">Brushed Gold</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Movement</span>
+              <span class="spec-value">Chronograph</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4 (SLIDES): GRAND AUTOMATIC LUXURY SLIDESHOW (6 SLIDES)
+    ========================================================== -->
+    <section id="slides" class="slides-section" aria-label="Luxury Watch Automatic Slideshow">
+      <div class="slides-header">
+        <span class="eyebrow-label">Fossil Signature · Gold Chronograph</span>
+        <h2 class="slides-title">Crafted to Command Every Hour</h2>
+      </div>
+
+      <div class="slide-carousel-shell" id="slideCarouselShell">
+        <div class="slide-viewport" aria-roledescription="carousel" aria-label="Six Luxury Watch Pillars">
+          <div class="slide-track" id="slideTrack">
+            <article class="luxury-slide" data-slide-index="0">
+              <div class="slide-meta">
+                <span class="slide-index">01 / 06</span>
+                <span class="slide-tag">Slide 01 · Chronograph Mastery</span>
+              </div>
+              <h3 class="slide-heading">Precision and Excellence</h3>
+              <blockquote class="slide-quote">
+                “Every second reflects precision. Every detail reflects excellence.”
+              </blockquote>
+              <p class="slide-text">
+                Celebrate the precision-inspired chronograph design, master calendar aperture, and meticulous attention
+                to detail that define every calibrated sweep of this elegant gold timepiece.
+              </p>
+            </article>
+
+            <article class="luxury-slide" data-slide-index="1">
+              <div class="slide-meta">
+                <span class="slide-index">02 / 06</span>
+                <span class="slide-tag">Slide 02 · Gold &amp; Obsidian</span>
+              </div>
+              <h3 class="slide-heading">Timeless Luxury</h3>
+              <blockquote class="slide-quote">
+                “True elegance never goes out of time.”
+              </blockquote>
+              <p class="slide-text">
+                The sophisticated gold-tone finish and elegant black dial create a distinctive, unmistakable look that
+                expresses timeless luxury from day to evening.
+              </p>
+            </article>
+
+            <article class="luxury-slide" data-slide-index="2">
+              <div class="slide-meta">
+                <span class="slide-index">03 / 06</span>
+                <span class="slide-tag">Slide 03 · Poise &amp; Stature</span>
+              </div>
+              <h3 class="slide-heading">Pride and Prestige</h3>
+              <blockquote class="slide-quote">
+                “Wear your confidence. Carry your pride. Make every moment memorable.”
+              </blockquote>
+              <p class="slide-text">
+                A distinctive timepiece crafted to complement personal style while representing enduring confidence,
+                meaningful achievement, and quiet prestige on every wrist.
+              </p>
+            </article>
+
+            <article class="luxury-slide" data-slide-index="3">
+              <div class="slide-meta">
+                <span class="slide-index">04 / 06</span>
+                <span class="slide-tag">Slide 04 · Artisan Finish</span>
+              </div>
+              <h3 class="slide-heading">Quality and Craftsmanship</h3>
+              <blockquote class="slide-quote">
+                “Greatness lives in the details that others overlook.”
+              </blockquote>
+              <p class="slide-text">
+                Discover the finely detailed dial, seamlessly finished gold-tone bracelet, mirror-polished case, and
+                distinctive chronograph craftsmanship built for lasting distinction.
+              </p>
+            </article>
+
+            <article class="luxury-slide" data-slide-index="4">
+              <div class="slide-meta">
+                <span class="slide-index">05 / 06</span>
+                <span class="slide-tag">Slide 05 · Enduring Worth</span>
+              </div>
+              <h3 class="slide-heading">Precious Value</h3>
+              <blockquote class="slide-quote">
+                “Some things tell time. Others make time more meaningful.”
+              </blockquote>
+              <p class="slide-price-badge">Fossil Signature CS-1 (FSI2000) · Verified MRP ₹67,495</p>
+              <p class="slide-text">
+                Explore the refined design, lasting product value, elegance, and enduring appeal of owning this
+                distinctive gold Fossil timepiece—a lasting keepsake worth ₹67,495.
+              </p>
+            </article>
+
+            <article class="luxury-slide" data-slide-index="5">
+              <div class="slide-meta">
+                <span class="slide-index">06 / 06</span>
+                <span class="slide-tag">Slide 06 · Personal Signature</span>
+              </div>
+              <h3 class="slide-heading">A Statement of Identity</h3>
+              <blockquote class="slide-quote">
+                “More than a timepiece. A reflection of who you are.”
+              </blockquote>
+              <p class="slide-text">
+                A true statement of individuality, sophistication, confidence, and timeless personal style—designed for
+                those who lead with quiet distinction.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="slide-controls" aria-label="Slideshow Navigation">
+          <button type="button" class="slide-nav-btn" id="slidePrevBtn" aria-label="Previous slide">←</button>
+          <div class="slide-indicators" id="slideIndicators" aria-label="Slide indicators">
+            <button type="button" class="slide-indicator active" data-slide="0"
+              aria-label="Slide 1: Precision and Excellence"></button>
+            <button type="button" class="slide-indicator" data-slide="1" aria-label="Slide 2: Timeless Luxury"></button>
+            <button type="button" class="slide-indicator" data-slide="2"
+              aria-label="Slide 3: Pride and Prestige"></button>
+            <button type="button" class="slide-indicator" data-slide="3"
+              aria-label="Slide 4: Quality and Craftsmanship"></button>
+            <button type="button" class="slide-indicator" data-slide="4" aria-label="Slide 5: Precious Value"></button>
+            <button type="button" class="slide-indicator" data-slide="5"
+              aria-label="Slide 6: A Statement of Identity"></button>
+          </div>
+          <button type="button" class="slide-nav-btn" id="slideNextBtn" aria-label="Next slide">→</button>
+        </div>
+      </div>
+
+      <div class="closing-manifesto slide-reveal-right">
+        <div class="gold-hairline" aria-hidden="true"></div>
+        <blockquote class="closing-quote">
+          “More than a watch, it is a statement of confidence, achievement, and timeless pride.”
+        </blockquote>
+        <a href="#intro" class="luxury-btn luxury-btn-subtle">
+          <span class="luxury-btn-text">Return to Beginning</span>
+          <span class="luxury-btn-arrow" aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-mark">FOSSIL · SIGNATURE CHRONOGRAPH · TIMELESS GOLD EDITION</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
